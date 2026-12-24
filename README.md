@@ -1,32 +1,32 @@
 # Spendly
 
-Aplikasi web untuk mencatat pengeluaran dan memantau batas anggaran. Proyek ini dibuat dalam kegiatan Coding Camp, Agustus 2026.
+A web application for recording expenses and monitoring a budget limit. It was made during Coding Camp in August 2026.
 
-## Fitur
+## Features
 
-- Tambah dan hapus transaksi dengan kategori Food, Transport, dan Fun
-- Batas anggaran dengan indikator pemakaian
-- Diagram lingkaran pengeluaran per kategori
-- Pengurutan transaksi berdasarkan waktu, nominal, atau kategori
-- Mode gelap dan terang
+- Add and delete transactions in the Food, Transport, and Fun categories
+- Budget limit with a usage indicator
+- Pie chart of spending by category
+- Transaction sorting by time, amount, or category
+- Dark and light modes
 
-## Teknologi
+## Tech Stack
 
 - HTML
 - CSS
-- JavaScript tanpa framework
+- Vanilla JavaScript
 - Chart.js
 - LocalStorage
 
-## Cara Menjalankan
+## Getting Started
 
 ```bash
 git clone https://github.com/rifkihariyanto25/CodingCamp-17August26-RifkiAdityaHariyanto.git
 cd CodingCamp-17August26-RifkiAdityaHariyanto
 ```
 
-Buka `index.html` melalui peramban.
+Open `index.html` in a browser.
 
-## Catatan
+## Notes
 
-- Data tersimpan di peramban sehingga tidak berpindah antarperangkat.
+- Data is stored in the browser, so it does not sync between devices.
