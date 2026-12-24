@@ -21,8 +21,8 @@ A web application for recording expenses and monitoring a budget limit. It was m
 ## Getting Started
 
 ```bash
-git clone https://github.com/rifkihariyanto25/CodingCamp-17August26-RifkiAdityaHariyanto.git
-cd CodingCamp-17August26-RifkiAdityaHariyanto
+git clone https://github.com/rifkihariyanto25/spendly-expense-tracker.git
+cd spendly-expense-tracker
 ```
 
 Open `index.html` in a browser.
