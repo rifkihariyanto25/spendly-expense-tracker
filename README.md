@@ -30,3 +30,7 @@ Open `index.html` in a browser.
 ## Notes
 
 - Data is stored in the browser, so it does not sync between devices.
+
+## License
+
+[MIT License](LICENSE). Copyright (c) 2026 Rifki Aditya Hariyanto. Keep this copyright notice when you copy or reuse the code.
